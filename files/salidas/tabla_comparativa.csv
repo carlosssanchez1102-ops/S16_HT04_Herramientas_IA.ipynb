@@ -1,0 +1,6 @@
+Modelo,Tamaño (KB),Reducción (x),Exactitud (%),ms por imagen
+Keras .keras (referencia),703.414,1.0,98.39,5.024
+TFLite float32,225.672,3.117,98.39,0.018
+TFLite rango dinámico,63.391,11.096,98.39,0.011
+TFLite float16,116.156,6.056,98.39,0.017
+TFLite int8 completo,63.219,11.127,98.42,0.014
